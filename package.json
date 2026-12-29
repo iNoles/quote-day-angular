@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@angular/build": "^21.2.7",
-    "@angular/cli": "^21.2.7",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^21.2.0",
     "typescript": "6.0",
     "jsdom": "^29.0.2",
